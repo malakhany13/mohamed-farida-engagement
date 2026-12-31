@@ -86,8 +86,8 @@ background-image:linear-gradient(90deg,transparent 204px,#fbf9f4 204px 218px,tra
  <p>January 2027</p><div class="big" id="time"></div><a class="btn" id="cal" target="_blank" rel="noopener">Add to Calendar</a></section>
 <section class="r"><small>Counting down</small><h2>Until the Big Day</h2><div class="count" id="count"></div></section>
 <section class="alt r"><small>Where</small><h2>Engagement Location</h2><div class="big">Bride's Home</div><p>New Cairo · Wednesday, 27 January 2027</p><div class="big">6:00 PM</div>
- <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/XVkRpvhGvj9j5LBp6">📍 Open Maps Location</a>
- <a class="map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/XVkRpvhGvj9j5LBp6" aria-label="Open location in Google Maps">
+ <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/mBqET5HNzoYq6bi69">📍 Open Maps Location</a>
+ <a class="map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/mBqET5HNzoYq6bi69" aria-label="Open location in Google Maps">
   <svg viewBox="0 0 24 32"><path fill="#2c5229" d="M12 0C5.4 0 0 5.3 0 11.8 0 20.500 12 32 12 32s12-11.500 12-20.200C24 5.3 18.600 0 12 0z"/><circle cx="12" cy="12" r="4.500" fill="#fff"/></svg>
   <span>Bride's Home - New Cairo</span><em>Google Maps ↗</em></a></section>
 <section class="r end"><small>Remember</small><h2>We didn't come here to sit pretty,<br>we came to party!</h2><div class="big">Waiting for you all ♥</div></section>
@@ -99,7 +99,7 @@ const start=new Date(`2027-01-27T${TIME}:00+02:00`);
 const $=i=>document.getElementById(i);
 $('time').textContent=start.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'Africa/Cairo'});
 const z=d=>d.toISOString().replace(/[-:]|\.\d{3}/g,'');
-$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Mohamed & Farida Engagement')+`&dates=${z(start)}/${z(new Date(+start+4*36e5))}&location=`+encodeURIComponent('https://maps.app.goo.gl/XVkRpvhGvj9j5LBp6');
+$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Mohamed & Farida Engagement')+`&dates=${z(start)}/${z(new Date(+start+4*36e5))}&location=`+encodeURIComponent('https://maps.app.goo.gl/mBqET5HNzoYq6bi69');
 function tick(){let s=Math.max(0,(start-Date.now())/1000|0);$('count').innerHTML=[['Days',s/86400],['Hrs',s/3600%24],['Min',s/60%60],['Sec',s%60]].map(([l,v])=>`<div><b>${String(v|0).padStart(2,'0')}</b>${l}</div>`).join('')}
 tick();setInterval(tick,1000);
 const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});
